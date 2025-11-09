@@ -1,0 +1,11 @@
+aiofiles==25.1.0
+Crawl4AI==0.4.248
+elevenlabs==2.22.0
+fastapi==0.121.1
+groq==0.33.0
+langchain==1.0.5
+ollama==0.6.0
+Pillow==12.0.0
+pinecone==7.3.0
+python-dotenv==1.2.1
+serpapi==0.1.5
